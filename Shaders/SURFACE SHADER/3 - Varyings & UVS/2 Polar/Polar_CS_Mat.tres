@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bone64spahpq4"]
+
+[ext_resource type="Shader" uid="uid://ca1ng8obtdgx1" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/Polar_CS_SHA.gdshader" id="1_ilpa2"]
+[ext_resource type="Texture2D" uid="uid://cixrikat00ucx" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/Assets/PolarSampleTex.png" id="2_kiud6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_ilpa2")
+shader_parameter/albedoMap = ExtResource("2_kiud6")
+shader_parameter/zoom = 0.8300000000743699
+shader_parameter/repeat = 4

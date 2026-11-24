@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://csgmcqfave3nr"]
+
+[ext_resource type="Material" uid="uid://dr2fk4yyq7xaa" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/Polar_VS_Mat.tres" id="1_6d8o6"]
+[ext_resource type="Material" uid="uid://bone64spahpq4" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/Polar_CS_Mat.tres" id="2_i3qjm"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_6d8o6"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_i3qjm"]
+sky_material = SubResource("ProceduralSkyMaterial_6d8o6")
+
+[sub_resource type="Environment" id="Environment_q4axi"]
+background_mode = 2
+sky = SubResource("Sky_i3qjm")
+sky_custom_fov = 70.2
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_4kxuq"]
+
+[node name="Node3D" type="Node3D" unique_id=1661637515]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=209719754]
+environment = SubResource("Environment_q4axi")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1290671278]
+transform = Transform3D(-0.8660254, -0.4330128, 0.24999996, -0.34779635, 0.88091266, 0.3209836, -0.35921815, 0.19103089, -0.913493, 0, 0.026977539, 0.15539551)
+shadow_enabled = true
+
+[node name="Minion - CS" type="MeshInstance3D" parent="." unique_id=77161882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5240989, 0, 0)
+material_override = ExtResource("2_i3qjm")
+mesh = SubResource("PlaneMesh_4kxuq")
+
+[node name="Minion - VS" type="MeshInstance3D" parent="." unique_id=2061172775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4242465, 0, 0)
+material_override = ExtResource("1_6d8o6")
+mesh = SubResource("PlaneMesh_4kxuq")
