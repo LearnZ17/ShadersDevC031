@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://0wbjmj7j2a1f"]
+
+[ext_resource type="Material" uid="uid://bpx6y35gg3yax" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/1 Scale & Offset/ScaleOffset_CS_Mat.tres" id="1_hmnam"]
+[ext_resource type="Material" uid="uid://b43db8ghuelbr" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/1 Scale & Offset/ScaleOffset_VS_Mat.tres" id="2_djyo4"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_mm1bc"]
+
+[node name="Node3D" type="Node3D" unique_id=232164835]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1837109533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0017214, 0, 0)
+material_override = ExtResource("1_hmnam")
+mesh = SubResource("BoxMesh_mm1bc")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=151136247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.93841195, 0, 0)
+material_override = ExtResource("2_djyo4")
+mesh = SubResource("BoxMesh_mm1bc")

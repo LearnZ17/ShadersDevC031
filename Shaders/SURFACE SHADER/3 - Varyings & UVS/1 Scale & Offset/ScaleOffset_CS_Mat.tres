@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bpx6y35gg3yax"]
+
+[ext_resource type="Shader" uid="uid://di0ncsvtoq0fg" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/1 Scale & Offset/ScaleOffset_CS_SHA.gdshader" id="1_ukoh0"]
+[ext_resource type="Texture2D" uid="uid://b1e5kw7yfctc1" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/1 Scale & Offset/Assets/ColorChecker.png" id="2_cnqt6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_ukoh0")
+shader_parameter/albedoMap = ExtResource("2_cnqt6")
+shader_parameter/tile = 2.01000002957888
+shader_parameter/speed = 0.1100000012666
