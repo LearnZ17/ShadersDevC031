@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c62vbiyj26d4e"]
+
+[ext_resource type="Material" uid="uid://dw1btpulj22nl" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/3 ScreenUVs/ScreenUV_VS_Mat.tres" id="1_e8q4x"]
+[ext_resource type="Material" uid="uid://b3t16rknepikv" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/3 ScreenUVs/ScreenUV_CS_Mat.tres" id="2_66sxh"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_4kxuq"]
+
+[node name="ScnScreeUVs" type="Node3D" unique_id=1635924602]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=702331598]
+transform = Transform3D(0.99254614, 0.015696235, -0.12085432, 0, 0.99167114, 0.1287956, 0.12186935, -0.12783557, 0.9842794, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Quad -VS" type="MeshInstance3D" parent="." unique_id=1863590960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.80841553, -0.021480083, 0.0030514002)
+material_override = ExtResource("1_e8q4x")
+mesh = SubResource("QuadMesh_4kxuq")
+
+[node name="Quad - CS" type="MeshInstance3D" parent="." unique_id=1209521602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.70033073, 0, 0)
+material_override = ExtResource("2_66sxh")
+mesh = SubResource("QuadMesh_4kxuq")

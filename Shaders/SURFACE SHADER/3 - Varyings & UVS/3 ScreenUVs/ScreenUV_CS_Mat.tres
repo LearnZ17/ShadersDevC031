@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b3t16rknepikv"]
+
+[ext_resource type="Shader" uid="uid://c3csvsggyq751" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/3 ScreenUVs/ScreenUV_CS_SHA.gdshader" id="1_0534h"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_0534h")

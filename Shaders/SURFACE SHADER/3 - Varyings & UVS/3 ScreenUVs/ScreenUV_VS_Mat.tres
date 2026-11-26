@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dw1btpulj22nl"]
+
+[ext_resource type="Shader" uid="uid://dwweqdsmndqfk" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/3 ScreenUVs/ScreenUV_VS_SHA.tres" id="1_v5sar"]
+[ext_resource type="Texture2D" uid="uid://bvruxe5hrwff3" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/3 ScreenUVs/Assets/map_dither_256.jpg" id="2_esg3h"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_v5sar")
+shader_parameter/MapOrWindow = true
+shader_parameter/MapResolution = 256.0
+shader_parameter/WindowResolution = 4.0
+shader_parameter/albedoMap = ExtResource("2_esg3h")
