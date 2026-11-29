@@ -10,8 +10,8 @@ config_version=5
 
 [application]
 
-config/name="ShaderDev31"
-run/main_scene="uid://dhcj5cb0j11gm"
+config/name="ShadersDev"
+run/main_scene="uid://djtvw5ig63mli"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

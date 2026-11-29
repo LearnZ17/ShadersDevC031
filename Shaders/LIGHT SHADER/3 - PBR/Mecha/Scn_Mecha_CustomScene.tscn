@@ -255,20 +255,28 @@ far = 236.81
 environment = SubResource("Environment_mtsm2")
 
 [node name="FogVolume" type="FogVolume" parent="WorldEnvironment" unique_id=1195600636]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 1.4901161e-08, 1, -6.524544, 13.468071, -67.547485)
-size = Vector3(263.4179, 239.96603, 299.73538)
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 1.4901161e-08, 1, -12.50074, 4.630436, -63.820755)
+visible = false
+size = Vector3(142.53232, 135.88487, 127.96242)
+shape = 0
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1157164516]
 transform = Transform3D(0.18007337, -0.8867349, -0.42576388, -0.16500506, -0.4539367, 0.8756226, -0.96971494, -0.08742311, -0.22805761, 3.8199673, 37.525005, -35.283684)
 light_color = Color(0.6761792, 0.8171245, 0.80974877, 1)
-light_energy = 0.224
-light_volumetric_fog_energy = 0.327
+light_energy = 0.087
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 0.0
+light_angular_distance = 3.21
+light_specular = 1.783
 shadow_enabled = true
-shadow_bias = 0.46
-shadow_normal_bias = 2.093
-shadow_transmittance_bias = -1.894
-shadow_opacity = 0.76
-shadow_blur = 1.701
+shadow_bias = 0.217
+shadow_normal_bias = 0.191
+shadow_transmittance_bias = 1.758
+shadow_opacity = 0.3
+shadow_blur = 0.95
+directional_shadow_mode = 0
+directional_shadow_fade_start = 0.735
+directional_shadow_pancake_size = 10.6
 
 [node name="Mecha" type="Node3D" parent="." unique_id=748870319]
 transform = Transform3D(17.498304, 0, -2.9802322e-07, 0, 17.498299, 0, 2.9802322e-07, 0, 17.498304, 0, 0, 0)

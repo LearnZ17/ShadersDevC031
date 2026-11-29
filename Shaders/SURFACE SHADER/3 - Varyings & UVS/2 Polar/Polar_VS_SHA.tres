@@ -40,7 +40,7 @@ linked_parent_graph_frame = 19
 op_type = 0
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_uy6o4"]
-size = Vector2(1924, 1158.0001)
+size = Vector2(1924.0001, 1158.0002)
 title = "POLAR MATHS"
 attached_nodes = PackedInt32Array(18, 10, 9, 8, 5, 4)
 
@@ -71,12 +71,13 @@ parameter_name = "repeat"
 param_type = 1
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_c735f"]
-size = Vector2(532, 260.00003)
+size = Vector2(532.00006, 280.00003)
 title = "POLAR NODAL"
 attached_nodes = PackedInt32Array(22, 24, 23)
 
 [sub_resource type="VisualShaderNodeSwitch" id="VisualShaderNodeSwitch_4kdth"]
 default_input_values = [0, false, 1, Vector2(1, 1), 2, Vector2(0, 0)]
+expanded_output_ports = [0]
 op_type = 3
 
 [sub_resource type="VisualShaderNodeBooleanParameter" id="VisualShaderNodeBooleanParameter_m17dt"]
@@ -88,13 +89,13 @@ texture_type = 1
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_6apfw"]
 linked_parent_graph_frame = 19
-size = Vector2(784.00006, 477.00034)
+size = Vector2(784, 477.0001)
 title = "RADIUS >> X AXIS"
 attached_nodes = PackedInt32Array(17, 7, 16, 20)
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_4rowq"]
 linked_parent_graph_frame = 19
-size = Vector2(784.00006, 617.0001)
+size = Vector2(784.00006, 617.00024)
 title = "ANGLE >> Y AXIS"
 attached_nodes = PackedInt32Array(13, 14, 12, 21, 15)
 
@@ -116,8 +117,9 @@ linked_parent_graph_frame = 19
 constant = 0.5
 
 [resource]
+modes/cull = 2
 flags/unshaded = true
-nodes/fragment/0/position = Vector2(720, 60)
+nodes/fragment/0/position = Vector2(900, -140)
 nodes/fragment/2/node = SubResource("VisualShaderNodeTexture_h7yki")
 nodes/fragment/2/position = Vector2(420, 60)
 nodes/fragment/3/node = SubResource("VisualShaderNodeTexture2DParameter_gtre4")
@@ -155,7 +157,7 @@ nodes/fragment/20/position = Vector2(-960, -100)
 nodes/fragment/21/node = SubResource("VisualShaderNodeIntParameter_5hf73")
 nodes/fragment/21/position = Vector2(-1040, 700)
 nodes/fragment/22/node = SubResource("VisualShaderNodeUVPolarCoord_5ro2f")
-nodes/fragment/22/position = Vector2(-380, -460)
+nodes/fragment/22/position = Vector2(-380, -480)
 nodes/fragment/23/node = SubResource("VisualShaderNodeParameterRef_a1dmt")
 nodes/fragment/23/position = Vector2(-640, -460)
 nodes/fragment/24/node = SubResource("VisualShaderNodeParameterRef_uy6o4")
@@ -163,7 +165,7 @@ nodes/fragment/24/position = Vector2(-640, -360)
 nodes/fragment/25/node = SubResource("VisualShaderNodeFrame_c735f")
 nodes/fragment/25/position = Vector2(-680, -500)
 nodes/fragment/26/node = SubResource("VisualShaderNodeSwitch_4kdth")
-nodes/fragment/26/position = Vector2(80, -140)
+nodes/fragment/26/position = Vector2(180, -180)
 nodes/fragment/27/node = SubResource("VisualShaderNodeBooleanParameter_m17dt")
-nodes/fragment/27/position = Vector2(-60, -300)
-nodes/fragment/connections = PackedInt32Array(3, 0, 2, 2, 8, 0, 10, 0, 9, 0, 10, 1, 10, 1, 12, 1, 10, 2, 12, 0, 12, 0, 13, 0, 14, 0, 13, 1, 13, 0, 15, 0, 10, 0, 16, 0, 7, 0, 17, 1, 17, 0, 18, 0, 15, 0, 18, 1, 2, 0, 0, 0, 16, 0, 20, 0, 20, 0, 17, 0, 21, 0, 15, 1, 23, 0, 22, 2, 24, 0, 22, 3, 27, 0, 26, 0, 22, 0, 26, 1, 18, 0, 26, 2, 26, 0, 2, 0)
+nodes/fragment/27/position = Vector2(60, -360)
+nodes/fragment/connections = PackedInt32Array(3, 0, 2, 2, 8, 0, 10, 0, 9, 0, 10, 1, 10, 1, 12, 1, 10, 2, 12, 0, 12, 0, 13, 0, 14, 0, 13, 1, 13, 0, 15, 0, 10, 0, 16, 0, 7, 0, 17, 1, 17, 0, 18, 0, 15, 0, 18, 1, 2, 0, 0, 0, 16, 0, 20, 0, 20, 0, 17, 0, 21, 0, 15, 1, 23, 0, 22, 2, 24, 0, 22, 3, 27, 0, 26, 0, 22, 0, 26, 1, 26, 0, 2, 0, 18, 0, 26, 2)

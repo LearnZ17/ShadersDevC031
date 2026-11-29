@@ -2,6 +2,8 @@
 
 [ext_resource type="Material" uid="uid://dr2fk4yyq7xaa" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/Polar_VS_Mat.tres" id="1_6d8o6"]
 [ext_resource type="Material" uid="uid://bone64spahpq4" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/Polar_CS_Mat.tres" id="2_i3qjm"]
+[ext_resource type="Material" uid="uid://c7if6wcea7hnl" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/NoisePolar_CS_Mat.tres" id="2_q4axi"]
+[ext_resource type="Material" uid="uid://ugr2rr3mnjx3" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/NoisePolar_VS_Mat.tres" id="4_8f17q"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_6d8o6"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -31,7 +33,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5240989, 0, 0)
 material_override = ExtResource("2_i3qjm")
 mesh = SubResource("PlaneMesh_4kxuq")
 
+[node name="Minion - CS2" type="MeshInstance3D" parent="." unique_id=1491051162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5829473, 0, 2.700562)
+material_override = ExtResource("2_q4axi")
+mesh = SubResource("PlaneMesh_4kxuq")
+
 [node name="Minion - VS" type="MeshInstance3D" parent="." unique_id=2061172775]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4242465, 0, 0)
 material_override = ExtResource("1_6d8o6")
+mesh = SubResource("PlaneMesh_4kxuq")
+
+[node name="Minion - VS2" type="MeshInstance3D" parent="." unique_id=1587662806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4210434, 0, 2.6653137)
+material_override = ExtResource("4_8f17q")
 mesh = SubResource("PlaneMesh_4kxuq")

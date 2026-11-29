@@ -13,12 +13,12 @@ default_value_enabled = true
 default_value = 1.0
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_5bx7f"]
-size = Vector2(586.99994, 364)
+size = Vector2(587.00006, 364)
 title = "ORM Map"
 attached_nodes = PackedInt32Array(4, 6)
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_acpbq"]
-size = Vector2(640.00006, 586.99994)
+size = Vector2(640, 587)
 title = "NORMAL MAP"
 attached_nodes = PackedInt32Array(3, 7, 10)
 

@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://c7if6wcea7hnl"]
+
+[ext_resource type="Shader" uid="uid://d04f8n4jt0exc" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/NoisePolar_CS_SHA.gdshader" id="1_wctu8"]
+[ext_resource type="Texture2D" uid="uid://cutnky0i1dbn6" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/T_PerlinNoise.png" id="2_qlj06"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_wctu8")
+shader_parameter/noise_tex = ExtResource("2_qlj06")
+shader_parameter/line_color = Color(0, 0, 0, 1)
+shader_parameter/base_color = Color(1, 1, 1, 1)
+shader_parameter/zoom = 0.05000000074506
+shader_parameter/repeat = 7
+shader_parameter/line_threshold = 0.46999998949456
+shader_parameter/softness = 0.0010000000475
+shader_parameter/inner_radius = 0.61999998614176
+shader_parameter/center_feather = 0.32999999262384
+shader_parameter/tip_jitter = 0.41999999061216
+shader_parameter/hard_circle_cutout = true
+shader_parameter/scroll_speed = 0.235

@@ -1,12 +1,20 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://dr2fk4yyq7xaa"]
 
-[ext_resource type="Shader" uid="uid://b8kfv1287bg5q" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/Polar_VS_SHA.tres" id="1_io3pc"]
-[ext_resource type="Texture2D" uid="uid://cixrikat00ucx" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/Assets/PolarSampleTex.png" id="2_rg72b"]
+[ext_resource type="Shader" uid="uid://d04f8n4jt0exc" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/NoisePolar_CS_SHA.gdshader" id="1_rg72b"]
+[ext_resource type="Texture2D" uid="uid://cutnky0i1dbn6" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/T_PerlinNoise.png" id="2_luchk"]
 
 [resource]
 render_priority = 0
-shader = ExtResource("1_io3pc")
-shader_parameter/zoom = 0.83
-shader_parameter/repeat = 5
-shader_parameter/MathsOrNodal = false
-shader_parameter/AlbedoMap = ExtResource("2_rg72b")
+shader = ExtResource("1_rg72b")
+shader_parameter/noise_tex = ExtResource("2_luchk")
+shader_parameter/line_color = Color(0.05957228, 0.105978705, 0.28670168, 1)
+shader_parameter/base_color = Color(0.044422954, 0.311616, 0.3675585, 1)
+shader_parameter/zoom = 0.05000000074506
+shader_parameter/repeat = 6
+shader_parameter/line_threshold = 0.42999999038864
+shader_parameter/softness = 0.090000004275
+shader_parameter/inner_radius = 0.23999999463552
+shader_parameter/center_feather = 0.0
+shader_parameter/tip_jitter = 0.499999988824
+shader_parameter/hard_circle_cutout = false
+shader_parameter/scroll_speed = 0.32
