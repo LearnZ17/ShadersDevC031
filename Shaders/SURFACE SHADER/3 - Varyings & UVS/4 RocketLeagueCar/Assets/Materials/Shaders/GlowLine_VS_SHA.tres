@@ -19,7 +19,6 @@ parameter_name = "emissionStrength"
 default_value_enabled = true
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3gc7h"]
-load_path = "res://.godot/imported/Image_0.png-ccda0e1948a60d6b0f6b97b4b4a0ffd9.s3tc.ctex"
 
 [sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_lvkuc"]
 expanded_output_ports = [0]

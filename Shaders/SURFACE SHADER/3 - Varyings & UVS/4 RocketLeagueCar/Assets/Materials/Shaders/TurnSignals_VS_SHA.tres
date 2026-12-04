@@ -1,7 +1,6 @@
 [gd_resource type="VisualShader" format=3 uid="uid://bppcky3m5gs52"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3gc7h"]
-load_path = "res://.godot/imported/Image_0.png-ccda0e1948a60d6b0f6b97b4b4a0ffd9.s3tc.ctex"
 
 [sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_riu8e"]
 source = 5

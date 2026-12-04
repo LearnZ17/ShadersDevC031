@@ -43,43 +43,43 @@ _subresources={
 "materials": {
 "Body": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/Body.tres",
-"use_external/path": "uid://cxkfn2fj1ad2a"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_body_Mat.tres",
+"use_external/path": "uid://b4e8a4xixr7fx"
 },
 "Brakedisc": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/Brakedisc.tres",
-"use_external/path": "uid://do4vg0xk3v7t7"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_brakeDisc_Mat.tres",
+"use_external/path": "uid://brfjkqlrmaa4h"
 },
 "Brakes": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/Brakes.tres",
-"use_external/path": "uid://dgvboxjnc3sam"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_brakes_Mat.tres",
+"use_external/path": "uid://brpo25jxvt1ju"
 },
 "Details": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/Details.tres",
-"use_external/path": "uid://buksb7mm6lhg7"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_details_Mat.tres",
+"use_external/path": "uid://cbhydnv0p2n4r"
 },
 "Disc": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/Disc.tres",
-"use_external/path": "uid://c6e61ly5oo1sw"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_disc_Mat.tres",
+"use_external/path": "uid://c3e05jg0rh7ta"
 },
 "Glowline": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/Glowline.tres",
-"use_external/path": "uid://ddjiwnxb4b73g"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_glowLine_Mat.tres",
+"use_external/path": "uid://1l6ts5hfnvbl"
 },
 "Grass": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/Grass.tres",
-"use_external/path": "uid://pc5rxfa8mcft"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_grass_Mat.tres",
+"use_external/path": "uid://ck67vtdquarad"
 },
 "LineBreaker": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/LineBreaker.tres",
-"use_external/path": "uid://clcbte4kwjd7x"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_lineBreaker_Mat.tres",
+"use_external/path": "uid://c4pij81wx7or8"
 },
 "Material": {
 "use_external/enabled": true,
@@ -93,28 +93,28 @@ _subresources={
 },
 "Tires": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/Tires.tres",
-"use_external/path": "uid://kp3hvtm05lyc"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_tires_Mat.tres",
+"use_external/path": "uid://ioptct55xucj"
 },
 "Turnsignals": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/Turnsignals.tres",
-"use_external/path": "uid://b71cbqj3drog7"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_turnSignals_Mat.tres",
+"use_external/path": "uid://c10wyb60sycfb"
 },
 "Window": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/Window.tres",
-"use_external/path": "uid://bfoffy7nymote"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_window_Mat.tres",
+"use_external/path": "uid://dkv48dhrjxnwa"
 },
 "Windowtint": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/Windowtint.tres",
-"use_external/path": "uid://chedfrkmxtb4m"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_windowInt_Mat.tres",
+"use_external/path": "uid://b7snrv4lkob1d"
 },
 "ground": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Mat/ground.tres",
-"use_external/path": "uid://bf1monuoqxy03"
+"use_external/fallback_path": "res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_ground_Mat.tres",
+"use_external/path": "uid://cyi10o5xikhl2"
 }
 }
 }
