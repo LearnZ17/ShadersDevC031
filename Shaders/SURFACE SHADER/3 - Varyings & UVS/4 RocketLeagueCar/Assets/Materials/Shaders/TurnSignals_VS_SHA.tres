@@ -1,0 +1,66 @@
+[gd_resource type="VisualShader" format=3 uid="uid://bppcky3m5gs52"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3gc7h"]
+load_path = "res://.godot/imported/Image_0.png-ccda0e1948a60d6b0f6b97b4b4a0ffd9.s3tc.ctex"
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_riu8e"]
+source = 5
+texture = SubResource("CompressedTexture2D_3gc7h")
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_78dc2"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(1, 1, 1), 2, Vector3(0.5, 0.5, 0.5)]
+op_type = 3
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_riu8e"]
+operator = 5
+
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_78dc2"]
+parameter_name = "emissionIntensity"
+hint = 2
+max = 10.0
+default_value_enabled = true
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_8mwlm"]
+source = 5
+texture = SubResource("CompressedTexture2D_3gc7h")
+
+[sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_6cukn"]
+parameter_name = "normalMap"
+texture_type = 2
+
+[sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_y0h78"]
+parameter_name = "colorEmission"
+default_value_enabled = true
+
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_riu8e"]
+parameter_name = "normalIntensity"
+hint = 2
+max = 5.0
+default_value_enabled = true
+default_value = 1.0
+
+[sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_de5y5"]
+parameter_name = "albedoNMap"
+texture_type = 2
+
+[resource]
+nodes/fragment/0/position = Vector2(440, 160)
+nodes/fragment/2/node = SubResource("VisualShaderNodeTexture_8mwlm")
+nodes/fragment/2/position = Vector2(200, 1060)
+nodes/fragment/3/node = SubResource("VisualShaderNodeTexture2DParameter_6cukn")
+nodes/fragment/3/position = Vector2(-120, 1000)
+nodes/fragment/7/node = SubResource("VisualShaderNodeColorParameter_y0h78")
+nodes/fragment/7/position = Vector2(-500, 240)
+nodes/fragment/8/node = SubResource("VisualShaderNodeFloatParameter_riu8e")
+nodes/fragment/8/position = Vector2(-100, 1360)
+nodes/fragment/9/node = SubResource("VisualShaderNodeTexture2DParameter_de5y5")
+nodes/fragment/9/position = Vector2(-400, -260)
+nodes/fragment/10/node = SubResource("VisualShaderNodeTexture_riu8e")
+nodes/fragment/10/position = Vector2(-160, -240)
+nodes/fragment/11/node = SubResource("VisualShaderNodeMix_78dc2")
+nodes/fragment/11/position = Vector2(160, -60)
+nodes/fragment/13/node = SubResource("VisualShaderNodeVectorOp_riu8e")
+nodes/fragment/13/position = Vector2(20, 380)
+nodes/fragment/14/node = SubResource("VisualShaderNodeFloatParameter_78dc2")
+nodes/fragment/14/position = Vector2(-380, 540)
+nodes/fragment/connections = PackedInt32Array(3, 0, 2, 2, 2, 0, 0, 9, 8, 0, 0, 10, 9, 0, 10, 2, 7, 0, 11, 1, 7, 0, 13, 0, 13, 0, 0, 5, 14, 0, 13, 1, 10, 0, 11, 0, 11, 0, 0, 0)

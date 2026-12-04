@@ -1,7 +1,7 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://c7if6wcea7hnl"]
 
 [ext_resource type="Shader" uid="uid://d04f8n4jt0exc" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/NoisePolar_CS_SHA.gdshader" id="1_wctu8"]
-[ext_resource type="Texture2D" uid="uid://cutnky0i1dbn6" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/T_PerlinNoise.png" id="2_qlj06"]
+[ext_resource type="Texture2D" uid="uid://cutnky0i1dbn6" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/T_PerlinNoise.png" id="2_qlj06"]
 
 [resource]
 render_priority = 0

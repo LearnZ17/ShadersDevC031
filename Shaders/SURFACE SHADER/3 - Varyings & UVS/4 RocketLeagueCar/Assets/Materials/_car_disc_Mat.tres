@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://c3e05jg0rh7ta"]
+
+[ext_resource type="Shader" uid="uid://43kcdq3dofnj" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Shaders/car_disc_CS_SHA.gdshader" id="1_rfkk1"]
+[ext_resource type="Texture2D" uid="uid://b46ib7w08lj20" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/_car_disc_albedo.jpeg" id="2_erdqx"]
+[ext_resource type="Texture2D" uid="uid://cq1jl8mu8j2q0" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/_car_disc_normal.png" id="3_b05ve"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_rfkk1")
+shader_parameter/albedoMap = ExtResource("2_erdqx")
+shader_parameter/normalMap = ExtResource("3_b05ve")
+shader_parameter/normalIntensity = 0.82999998144784

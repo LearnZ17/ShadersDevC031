@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://c10wyb60sycfb"]
+
+[ext_resource type="Shader" uid="uid://bppcky3m5gs52" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Shaders/TurnSignals_VS_SHA.tres" id="1_tfv6f"]
+[ext_resource type="Texture2D" uid="uid://da8vgqug1c3ak" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/_car_details_emissive_Map.png" id="2_kw6ab"]
+[ext_resource type="Texture2D" uid="uid://w0n1gol16irr" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/_car_turnsignals_normal.png" id="2_togbm"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_tfv6f")
+shader_parameter/albedoNMap = ExtResource("2_kw6ab")
+shader_parameter/colorEmission = Color(1, 1, 0.28627452, 1)
+shader_parameter/emissionIntensity = 5.10000007599612
+shader_parameter/normalMap = ExtResource("2_togbm")
+shader_parameter/normalIntensity = 1.0000000149012

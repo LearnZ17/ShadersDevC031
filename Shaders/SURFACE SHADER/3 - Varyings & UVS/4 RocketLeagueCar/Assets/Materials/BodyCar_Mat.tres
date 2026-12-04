@@ -1,7 +1,0 @@
-[gd_resource type="ShaderMaterial" format=3 uid="uid://b4e8a4xixr7fx"]
-
-[ext_resource type="Shader" uid="uid://cumnuy5osuuwy" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/BodyCar_VS_SHA.tres" id="1_3y2go"]
-
-[resource]
-render_priority = 0
-shader = ExtResource("1_3y2go")

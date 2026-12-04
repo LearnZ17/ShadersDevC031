@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ck67vtdquarad"]
+
+[ext_resource type="Shader" uid="uid://d36m3sie7aerg" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Shaders/simpleColor_CS_SHA.gdshader" id="1_h1po0"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_h1po0")
+shader_parameter/baseColor = Color(6.6420434e-06, 0.91274214, 0.41896564, 1)

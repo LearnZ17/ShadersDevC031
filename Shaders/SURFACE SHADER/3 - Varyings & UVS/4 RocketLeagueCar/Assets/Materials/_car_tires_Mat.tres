@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ioptct55xucj"]
+
+[ext_resource type="Shader" uid="uid://dc12mvl0cvmq7" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Shaders/colorNormal_CS_SHA.gdshader" id="1_i23m2"]
+[ext_resource type="Texture2D" uid="uid://6e7dj3n1ll2m" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/Tires_normal.png" id="2_ia270"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_i23m2")
+shader_parameter/baseColor = Color(0, 0, 0, 1)
+shader_parameter/normalMap = ExtResource("2_ia270")
+shader_parameter/normalIntensity = 2.6599999405436803
