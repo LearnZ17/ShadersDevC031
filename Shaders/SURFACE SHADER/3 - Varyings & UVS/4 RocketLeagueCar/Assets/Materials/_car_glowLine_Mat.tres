@@ -1,7 +1,7 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://1l6ts5hfnvbl"]
 
-[ext_resource type="Shader" uid="uid://d0aqnuwte4x3f" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Shaders/GlowLine_VS_SHA.tres" id="1_8fx5m"]
-[ext_resource type="Texture2D" uid="uid://c4yq5we0mce0w" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/_car_glowline_baseColor.png" id="2_eag88"]
+[ext_resource type="Shader" uid="uid://d0aqnuwte4x3f" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/_shaders/GlowLine_VS_SHA.tres" id="1_8fx5m"]
+[ext_resource type="Texture2D" uid="uid://c4yq5we0mce0w" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_car_glowline_baseColor.png" id="2_eag88"]
 
 [resource]
 render_priority = 0

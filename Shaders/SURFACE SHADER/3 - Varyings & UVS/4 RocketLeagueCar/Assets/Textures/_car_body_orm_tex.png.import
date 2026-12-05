@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c4qbyya7smyob"
-path.s3tc="res://.godot/imported/_shape_pattern.png-90cd7cca005b181d7356fbb7270afcf1.s3tc.ctex"
+uid="uid://d3d7t7vr2ne5d"
+path.s3tc="res://.godot/imported/_car_body_orm_tex.png-05d343fd5df7c21b14e62bd44eb0538f.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/_shape_pattern.png"
-dest_files=["res://.godot/imported/_shape_pattern.png-90cd7cca005b181d7356fbb7270afcf1.s3tc.ctex"]
+source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_car_body_orm_tex.png"
+dest_files=["res://.godot/imported/_car_body_orm_tex.png-05d343fd5df7c21b14e62bd44eb0538f.s3tc.ctex"]
 
 [params]
 
@@ -31,11 +31,11 @@ roughness/src_normal=""
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2
-process/channel_remap/alpha=8
+process/channel_remap/alpha=3
 process/fix_alpha_border=false
 process/premult_alpha=false
 process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

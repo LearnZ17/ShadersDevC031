@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c4yq5we0mce0w"
-path.s3tc="res://.godot/imported/_car_glowline_baseColor.png-fd1117876288acb985a6862cbc0ce627.s3tc.ctex"
+uid="uid://b46ib7w08lj20"
+path.s3tc="res://.godot/imported/_car_disc_albedo.jpeg-bd17d9bb4625a2ed6a098ff5eb4edf99.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/_car_glowline_baseColor.png"
-dest_files=["res://.godot/imported/_car_glowline_baseColor.png-fd1117876288acb985a6862cbc0ce627.s3tc.ctex"]
+source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_car_disc_albedo.jpeg"
+dest_files=["res://.godot/imported/_car_disc_albedo.jpeg-bd17d9bb4625a2ed6a098ff5eb4edf99.s3tc.ctex"]
 
 [params]
 

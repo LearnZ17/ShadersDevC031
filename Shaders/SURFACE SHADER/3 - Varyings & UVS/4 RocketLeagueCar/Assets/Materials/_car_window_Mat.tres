@@ -1,6 +1,6 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://dkv48dhrjxnwa"]
 
-[ext_resource type="Shader" uid="uid://dso2uotay1tux" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Shaders/glass_CS_SHA.gdshader" id="1_y3a4o"]
+[ext_resource type="Shader" uid="uid://dso2uotay1tux" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/_shaders/glass_CS_SHA.gdshader" id="1_y3a4o"]
 
 [resource]
 render_priority = 0

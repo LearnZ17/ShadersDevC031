@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://djtvw5ig63mli"]
 
 [ext_resource type="Material" uid="uid://dr2fk4yyq7xaa" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/Polar_VS_Mat.tres" id="2_300h5"]
-[ext_resource type="Texture2D" uid="uid://curc30lbpfjlw" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/_hdr_image.png" id="2_qju5l"]
+[ext_resource type="Texture2D" uid="uid://curc30lbpfjlw" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_hdr_image.png" id="2_qju5l"]
 [ext_resource type="Material" uid="uid://cbhydnv0p2n4r" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_details_Mat.tres" id="4_1npyc"]
 [ext_resource type="PackedScene" uid="uid://c8uueqkwdb8x7" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/rocketleaguecar.glb" id="4_iat02"]
 [ext_resource type="Material" uid="uid://b4e8a4xixr7fx" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_body_Mat.tres" id="5_u6317"]
@@ -68,8 +68,8 @@ shadow_enabled = true
 
 [node name="Skybox" type="MeshInstance3D" parent="." unique_id=438367325]
 transform = Transform3D(146.72386, 13.734013, -19.926397, -17.683508, 144.43263, -30.660666, 16.522022, 32.621464, 144.14029, -4.180359, -9.838776, 20.998512)
-visible = false
 material_override = ExtResource("2_300h5")
+transparency = 0.15
 cast_shadow = 0
 ignore_occlusion_culling = true
 visibility_range_fade_mode = 1
@@ -77,49 +77,51 @@ mesh = SubResource("SphereMesh_4kxuq")
 
 [node name="rocketleaguecar" parent="." unique_id=1779656680 instance=ExtResource("4_iat02")]
 
-[node name="_body" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1107719324) index="0" unique_id=923208168]
+[node name="_body" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="0" unique_id=394282590]
+transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033752e-09, 0.010672285, 0, -0.0031528058, -5.088942e-09, 0.0073213745, -0.22483063, 0.116769426)
 material_override = ExtResource("5_u6317")
 
-[node name="_brakedisc" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1107719324) index="1" unique_id=1758399493]
+[node name="_brakedisc" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="1" unique_id=617129619]
 transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033753e-09, 0.010672285, 0, -0.003152806, -5.0889404e-09, 0.5569747, -0.5097585, -0.4773287)
 material_override = ExtResource("6_5v6yl")
 
-[node name="_brakes" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1107719324) index="2" unique_id=1607077708]
+[node name="_brakes" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="2" unique_id=584457233]
 material_override = ExtResource("7_i8560")
 
-[node name="_details" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1107719324) index="3" unique_id=244193405]
+[node name="_details" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="3" unique_id=299255724]
+transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033752e-09, 0.010672285, 0, -0.0031528058, -5.088942e-09, 0.0073213745, -0.22483063, 0.116769426)
 material_override = ExtResource("4_1npyc")
 
-[node name="_disc" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1107719324) index="4" unique_id=1361979136]
+[node name="_disc" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="4" unique_id=1127147211]
 material_override = ExtResource("6_vvy0b")
 
-[node name="_glowline" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1107719324) index="5" unique_id=866622654]
+[node name="_glowline" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="5" unique_id=786044813]
 transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033752e-09, 0.010672285, 0, -0.0031528058, -5.0889417e-09, -0.51996386, -0.5052354, -0.47604194)
 material_override = ExtResource("10_lecpd")
 
-[node name="_linebreaker" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1107719324) index="6" unique_id=1764824259]
+[node name="_linebreaker" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="6" unique_id=666900321]
 transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033752e-09, 0.010672285, 0, -0.0031528058, -5.088942e-09, -0.5206922, -0.5052354, -0.47631004)
 material_override = ExtResource("11_5prj2")
 
-[node name="_tires" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1107719324) index="7" unique_id=363513028]
+[node name="_tires" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="7" unique_id=1094726799]
 material_override = ExtResource("10_i8560")
 
-[node name="_turnsignals" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1107719324) index="8" unique_id=1714304952]
-transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033749e-09, 0.010672283, 0, -0.0031528056, -5.0889417e-09, 0.007321138, -0.22483063, 0.11676942)
+[node name="_turnsignals" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="8" unique_id=324949411]
+transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033749e-09, 0.010672283, 0, -0.0031528056, -5.0889417e-09, 0.007321138, -0.22483063, 0.116769426)
 material_override = ExtResource("11_xc60m")
 
-[node name="_window" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1107719324) index="9" unique_id=958178734]
+[node name="_window" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="9" unique_id=1879333903]
 transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033752e-09, 0.010672285, 0, -0.0031528058, -5.088942e-09, 0.007321138, -0.22483063, 0.116769426)
 material_override = ExtResource("12_heum4")
 
-[node name="_windowtint" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1107719324) index="10" unique_id=386071758]
+[node name="_windowtint" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="10" unique_id=1604020066]
 material_override = ExtResource("13_t71j7")
 
-[node name="_grassPatch" parent="rocketleaguecar/_grass" parent_id_path=PackedInt32Array(1779656680, 1885306118) index="0" unique_id=383167480]
+[node name="_grassPatch" parent="rocketleaguecar/_grass" parent_id_path=PackedInt32Array(1779656680, 2036420327) index="0" unique_id=535493972]
 transform = Transform3D(0.0010049933, 0.0011503428, -0.00042711434, 3.130025e-05, -1.4253861e-05, 0.064991765, 0.001143817, -0.0010103369, -0.0014032061, 0.03823229, -0.85246676, 0.025350068)
 material_override = ExtResource("16_5prj2")
 
-[node name="_ground" parent="rocketleaguecar/_grass" parent_id_path=PackedInt32Array(1779656680, 1885306118) index="1" unique_id=102974114]
+[node name="_ground" parent="rocketleaguecar/_grass" parent_id_path=PackedInt32Array(1779656680, 2036420327) index="1" unique_id=1283386338]
 transform = Transform3D(0.0010049933, 0.0011503428, -0.00042712994, 3.1301402e-05, -1.4254386e-05, 0.064991765, 0.001143817, -0.0010103369, -0.0014032581, 0.03844252, -0.85246676, 0.025420252)
 material_override = ExtResource("7_se85u")
 

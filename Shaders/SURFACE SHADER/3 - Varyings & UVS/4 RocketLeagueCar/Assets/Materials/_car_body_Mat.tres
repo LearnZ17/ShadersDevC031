@@ -1,14 +1,19 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://b4e8a4xixr7fx"]
 
-[ext_resource type="Shader" uid="uid://cumnuy5osuuwy" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Shaders/BodyCar_VS_SHA.tres" id="1_3y2go"]
-[ext_resource type="Texture2D" uid="uid://fhpo58x6fht1" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/T_NoiseHurl.png" id="2_4f0bs"]
-[ext_resource type="Texture2D" uid="uid://f43igpegu63m" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/_car_body_albedo_RL_tex.jpeg" id="3_4f0bs"]
-[ext_resource type="Texture2D" uid="uid://d3d7t7vr2ne5d" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/_car_body_orm_tex.png" id="4_ccwjt"]
+[ext_resource type="Shader" uid="uid://cumnuy5osuuwy" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/_shaders/BodyCar_VS_SHA.tres" id="1_g1nj8"]
+[ext_resource type="Texture2D" uid="uid://fhpo58x6fht1" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/T_NoiseHurl.png" id="2_4f0bs"]
+[ext_resource type="Texture2D" uid="uid://f43igpegu63m" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_car_body_albedo_RL_tex.jpeg" id="3_4f0bs"]
+[ext_resource type="Texture2D" uid="uid://d3d7t7vr2ne5d" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_car_body_orm_tex.png" id="4_ccwjt"]
+[ext_resource type="Texture2D" uid="uid://ol8r1r2idiur" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_zebra_pattern.jpg" id="5_oi26u"]
 
 [resource]
 render_priority = 0
-shader = ExtResource("1_3y2go")
+shader = ExtResource("1_g1nj8")
+shader_parameter/offsetXPattern = 0.01
+shader_parameter/scalePattern = Vector2(5, 5)
+shader_parameter/patternTexture = ExtResource("5_oi26u")
 shader_parameter/albedoMap = ExtResource("3_4f0bs")
+shader_parameter/mixFactor = 0.80000001192096
 shader_parameter/o_r_m_Map = ExtResource("4_ccwjt")
 shader_parameter/sparksIntensity = 100.0
 shader_parameter/parallax = 50.0

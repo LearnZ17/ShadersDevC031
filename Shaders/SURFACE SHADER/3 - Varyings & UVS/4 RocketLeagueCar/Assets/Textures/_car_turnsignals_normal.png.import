@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://da8vgqug1c3ak"
-path.bptc="res://.godot/imported/_car_details_emissive_Map.png-d2220af832a5450466547c0aac853667.bptc.ctex"
+uid="uid://w0n1gol16irr"
+path.s3tc="res://.godot/imported/_car_turnsignals_normal.png-0a58412e976f5f6fb3d4552b2faae86e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,19 +11,19 @@ metadata={
 
 [deps]
 
-source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/Textures/_car_details_emissive_Map.png"
-dest_files=["res://.godot/imported/_car_details_emissive_Map.png-d2220af832a5450466547c0aac853667.bptc.ctex"]
+source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_car_turnsignals_normal.png"
+dest_files=["res://.godot/imported/_car_turnsignals_normal.png-0a58412e976f5f6fb3d4552b2faae86e.s3tc.ctex"]
 
 [params]
 
 compress/mode=2
-compress/high_quality=true
+compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=0
 compress/normal_map=2
-compress/channel_pack=0
+compress/channel_pack=1
 mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=1
