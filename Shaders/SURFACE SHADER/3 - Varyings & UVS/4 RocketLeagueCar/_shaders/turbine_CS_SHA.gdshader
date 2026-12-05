@@ -1,6 +1,6 @@
 shader_type spatial;
 
-render_mode shadows_disabled;
+render_mode shadows_disabled, unshaded, cull_disabled;
 
 group_uniforms Properties;
 		uniform float multiplier = 0.5;

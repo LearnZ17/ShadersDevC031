@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://6e7dj3n1ll2m"
-path.s3tc="res://.godot/imported/Tires_normal.png-dca2a2f14550eda1d109e0b1d280952a.s3tc.ctex"
+path.s3tc="res://.godot/imported/_car_tires_normal.png-99bea1c0f40f08105e3acb82b619a98b.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/Tires_normal.png"
-dest_files=["res://.godot/imported/Tires_normal.png-dca2a2f14550eda1d109e0b1d280952a.s3tc.ctex"]
+source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_car_tires_normal.png"
+dest_files=["res://.godot/imported/_car_tires_normal.png-99bea1c0f40f08105e3acb82b619a98b.s3tc.ctex"]
 
 [params]
 

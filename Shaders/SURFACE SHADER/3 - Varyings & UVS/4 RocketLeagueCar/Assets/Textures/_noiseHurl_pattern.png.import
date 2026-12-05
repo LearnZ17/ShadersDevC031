@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cutnky0i1dbn6"
-path.s3tc="res://.godot/imported/T_PerlinNoise.png-99a43e6759a84865841089e0c09c00cb.s3tc.ctex"
+uid="uid://fhpo58x6fht1"
+path.s3tc="res://.godot/imported/_noiseHurl_pattern.png-b99c793c229b91fab35f79660ea58381.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/T_PerlinNoise.png"
-dest_files=["res://.godot/imported/T_PerlinNoise.png-99a43e6759a84865841089e0c09c00cb.s3tc.ctex"]
+source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_noiseHurl_pattern.png"
+dest_files=["res://.godot/imported/_noiseHurl_pattern.png-b99c793c229b91fab35f79660ea58381.s3tc.ctex"]
 
 [params]
 
@@ -21,8 +21,8 @@ compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
-compress/hdr_compression=0
-compress/normal_map=2
+compress/hdr_compression=1
+compress/normal_map=0
 compress/channel_pack=1
 mipmaps/generate=true
 mipmaps/limit=-1

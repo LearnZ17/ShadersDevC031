@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c62vbiyj26d4e"]
 
 [ext_resource type="Material" uid="uid://dw1btpulj22nl" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/3 ScreenUVs/ScreenUV_VS_Mat.tres" id="1_e8q4x"]
+[ext_resource type="Material" uid="uid://bjix7m870miq5" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/turbine_screenUV_VS_Mat.tres" id="2_6bmij"]
 [ext_resource type="Material" uid="uid://b3t16rknepikv" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/3 ScreenUVs/ScreenUV_CS_Mat.tres" id="2_66sxh"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_4kxuq"]
@@ -14,6 +15,11 @@ shadow_enabled = true
 [node name="Quad -VS" type="MeshInstance3D" parent="." unique_id=1863590960]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.80841553, -0.021480083, 0.0030514002)
 material_override = ExtResource("1_e8q4x")
+mesh = SubResource("QuadMesh_4kxuq")
+
+[node name="Quad -VS2" type="MeshInstance3D" parent="." unique_id=1736315410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1594553, -0.021480083, 0.0030514002)
+material_override = ExtResource("2_6bmij")
 mesh = SubResource("QuadMesh_4kxuq")
 
 [node name="Quad - CS" type="MeshInstance3D" parent="." unique_id=1209521602]

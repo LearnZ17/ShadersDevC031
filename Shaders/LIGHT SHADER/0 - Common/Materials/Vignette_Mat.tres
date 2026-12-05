@@ -5,7 +5,7 @@
 [resource]
 shader = ExtResource("1_35dwl")
 shader_parameter/player_position = Vector2(0.5, 0.5)
-shader_parameter/black = Color(0, 0, 0, 1)
-shader_parameter/MULTIPLIER = 0.5
-shader_parameter/SCALE = 0.41
-shader_parameter/SOFTNESS = 0.325
+shader_parameter/black = Color(0.01827164, 0.16402277, 0.62908286, 1)
+shader_parameter/MULTIPLIER = 0.335
+shader_parameter/SCALE = 0.405
+shader_parameter/SOFTNESS = 0.505

@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://djtvw5ig63mli"]
 
+[ext_resource type="Material" uid="uid://dqoq0yamo8kej" path="res://Shaders/LIGHT SHADER/0 - Common/Materials/Vignette_Mat.tres" id="1_scfx5"]
 [ext_resource type="Material" uid="uid://dr2fk4yyq7xaa" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/2 Polar/Polar_VS_Mat.tres" id="2_300h5"]
 [ext_resource type="Texture2D" uid="uid://curc30lbpfjlw" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_hdr_image.png" id="2_qju5l"]
 [ext_resource type="Material" uid="uid://cbhydnv0p2n4r" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_details_Mat.tres" id="4_1npyc"]
@@ -18,10 +19,10 @@
 [ext_resource type="Material" uid="uid://b7snrv4lkob1d" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_windowInt_Mat.tres" id="13_t71j7"]
 [ext_resource type="Material" uid="uid://ck67vtdquarad" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_grass_Mat.tres" id="16_5prj2"]
 [ext_resource type="Material" uid="uid://cg0xynjlkl2qn" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_generic_turbine_3.tres" id="18_hrnv8"]
-[ext_resource type="Material" uid="uid://dcdvuspxcanqw" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_generic_turbine.tres" id="18_v3k5k"]
 [ext_resource type="Material" uid="uid://bo0k1lhluysmw" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_turbine2_center_Mat.tres" id="19_jlxlp"]
 [ext_resource type="Material" uid="uid://df43g48henkwk" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_turbine_center_Mat.tres" id="19_xdpir"]
 [ext_resource type="Material" uid="uid://bu7vc0l421akd" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_generic_turbine_1.tres" id="20_xdpir"]
+[ext_resource type="Material" uid="uid://bjix7m870miq5" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/turbine_screenUV_VS_Mat.tres" id="21_jlxlp"]
 [ext_resource type="Material" uid="uid://diw53f4ff5m04" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_generic_turbine_2.tres" id="21_s1ctx"]
 [ext_resource type="Material" uid="uid://dychoy02xsq7r" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_turbine3_center_Mat.tres" id="24_scfx5"]
 
@@ -30,13 +31,21 @@ panorama = ExtResource("2_qju5l")
 
 [sub_resource type="Sky" id="Sky_e53la"]
 sky_material = SubResource("PanoramaSkyMaterial_g7kvi")
+process_mode = 2
 radiance_size = 2
 
 [sub_resource type="Environment" id="Environment_c3qcd"]
 background_mode = 2
-background_energy_multiplier = 2.33
+background_energy_multiplier = 0.41
 sky = SubResource("Sky_e53la")
-sky_custom_fov = 31.4
+sky_custom_fov = 94.1
+sky_rotation = Vector3(0, -3.551745, 0)
+glow_enabled = true
+glow_normalized = true
+glow_intensity = 0.19
+glow_hdr_threshold = 0.0
+glow_hdr_scale = 1.81
+glow_map_strength = 0.73
 fog_light_color = Color(0.17252204, 0.3883033, 0.6066711, 1)
 volumetric_fog_density = 0.0293
 volumetric_fog_albedo = Color(0.22083926, 0.2886566, 0.70308113, 1)
@@ -49,19 +58,32 @@ volumetric_fog_temporal_reprojection_amount = 0.632
 
 [node name="Node3D" type="Node3D" unique_id=246012217]
 
-[node name="CamPivot" type="Node3D" parent="." unique_id=32469042]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1109066, 16.317398, 12.65975)
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=1390711259]
+material = ExtResource("1_scfx5")
+propagate_maximum_size = false
+offset_right = 1166.0
+offset_bottom = 658.0
+size_flags_horizontal = 15
+size_flags_vertical = 15
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=741607529]
+handle_input_locally = false
+size = Vector2i(1166, 658)
+render_target_update_mode = 4
+
+[node name="CamPivot" type="Node3D" parent="SubViewportContainer/SubViewport" unique_id=32469042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1109066, 11.80732, 2.1604786)
 script = ExtResource("13_qoriw")
-min_zoom = 10.0
-max_zoom = 45.0
+min_zoom = 15.0
+max_zoom = 150.0
 
-[node name="Vertical_X_Pivot" type="Node3D" parent="CamPivot" unique_id=1628873016]
+[node name="Vertical_X_Pivot" type="Node3D" parent="SubViewportContainer/SubViewport/CamPivot" unique_id=1628873016]
 
-[node name="SpringArm3D" type="SpringArm3D" parent="CamPivot/Vertical_X_Pivot" unique_id=291066981]
+[node name="SpringArm3D" type="SpringArm3D" parent="SubViewportContainer/SubViewport/CamPivot/Vertical_X_Pivot" unique_id=291066981]
 transform = Transform3D(1, 0, 0, 0, 0.9943379, 0.10626407, 0, -0.10626407, 0.9943379, 0, 0, 0)
-spring_length = 10.0
+spring_length = 20.0
 
-[node name="Camera3D" type="Camera3D" parent="CamPivot/Vertical_X_Pivot/SpringArm3D" unique_id=1253270365]
+[node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport/CamPivot/Vertical_X_Pivot/SpringArm3D" unique_id=1253270365]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.63, 7.813)
 current = true
 fov = 77.7
@@ -74,7 +96,7 @@ transform = Transform3D(-0.3681247, -0.71225005, 0.5976488, 0, 0.64278764, 0.766
 shadow_enabled = true
 
 [node name="Skybox" type="MeshInstance3D" parent="." unique_id=438367325]
-transform = Transform3D(146.72386, 13.734013, -19.926397, -17.683508, 144.43263, -30.660666, 16.522022, 32.621464, 144.14029, -4.180359, -9.838776, 20.998512)
+transform = Transform3D(141.1614, 0.4838295, -46.763298, -20.890282, 133.69044, -61.677002, 41.840607, 65.11698, 126.97526, -12.10537, -11.183075, -10.00946)
 material_override = ExtResource("2_300h5")
 cast_shadow = 0
 ignore_occlusion_culling = true
@@ -99,6 +121,7 @@ transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033752e-09, 0.010672285, 0, -
 material_override = ExtResource("4_1npyc")
 
 [node name="_disc" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="4" unique_id=1127147211]
+transform = Transform3D(0.0049467473, 0, 0, 0, -1.503375e-09, 0.010672283, 0, -0.0031528054, -5.088941e-09, 0.5965813, -0.42504996, 0.5430263)
 material_override = ExtResource("6_vvy0b")
 
 [node name="_glowline" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="5" unique_id=786044813]
@@ -121,14 +144,15 @@ transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033752e-09, 0.010672285, 0, -
 material_override = ExtResource("12_heum4")
 
 [node name="_windowtint" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="10" unique_id=1604020066]
+transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033752e-09, 0.010672285, 0, -0.0031528058, -5.0889417e-09, 0.007321138, -0.22483063, 0.116769426)
 material_override = ExtResource("13_t71j7")
 
 [node name="_grassPatch" parent="rocketleaguecar/_grass" parent_id_path=PackedInt32Array(1779656680, 2036420327) index="0" unique_id=535493972]
-transform = Transform3D(0.0010049933, 0.0011503428, -0.00042711434, 3.130025e-05, -1.4253861e-05, 0.064991765, 0.001143817, -0.0010103369, -0.0014032061, 0.03823229, -0.85246676, 0.025350068)
+transform = Transform3D(0.0009988939, 0.0011487509, 0.005389903, -0.00012228811, -6.103646e-05, 0.06474655, 0.0011430512, -0.0010104048, 0.002216694, 0.038355462, -0.8022357, 0.025205007)
 material_override = ExtResource("16_5prj2")
 
 [node name="_ground" parent="rocketleaguecar/_grass" parent_id_path=PackedInt32Array(1779656680, 2036420327) index="1" unique_id=1283386338]
-transform = Transform3D(0.0010049933, 0.0011503428, -0.00042712994, 3.1301402e-05, -1.4254386e-05, 0.064991765, 0.001143817, -0.0010103369, -0.0014032581, 0.03844252, -0.85246676, 0.025420252)
+transform = Transform3D(0.0009743877, 0.0011148691, -0.015982043, 0.0002471711, 0.0002827322, 0.06301314, 0.0011440208, -0.0010106441, -2.0253947e-06, 0.038442515, -0.85246676, 0.025420252)
 material_override = ExtResource("7_se85u")
 
 [node name="_L_nitro" parent="rocketleaguecar/_vfx" parent_id_path=PackedInt32Array(1779656680, 1949055668) index="0" unique_id=228216858]
@@ -142,11 +166,14 @@ surface_material_override/0 = ExtResource("18_hrnv8")
 surface_material_override/1 = ExtResource("19_jlxlp")
 
 [node name="C_propulsor" parent="rocketleaguecar/_vfx/_rocket" parent_id_path=PackedInt32Array(1779656680, 1240229337) index="0" unique_id=1104469865]
+transform = Transform3D(0.5781626, 0, 0, 0, 0.5687858, -0.012643045, 0, 0.030326558, 0.23712501, -0.15999857, 0.053399086, -3.9191418)
+transparency = 0.45
 surface_material_override/0 = ExtResource("19_xdpir")
 
 [node name="C_propulsorribbon" parent="rocketleaguecar/_vfx/_rocket" parent_id_path=PackedInt32Array(1779656680, 1240229337) index="1" unique_id=1757830716]
-transform = Transform3D(1.1396234, 0, 0, 0, 1.1396234, 0, 0, 0, 2.3143423, 0.093131036, -0.063566685, -3.5168114)
-surface_material_override/0 = ExtResource("18_v3k5k")
+transform = Transform3D(1.1396234, 0, 0, 0, 1.1396234, 0, 0, 0, 4.017241, 0.093131036, -0.063566685, -4.494812)
+transparency = 0.47
+surface_material_override/0 = ExtResource("21_jlxlp")
 
 [node name="C_turbinepropulsor" parent="rocketleaguecar/_vfx/_rocket" parent_id_path=PackedInt32Array(1779656680, 1240229337) index="2" unique_id=960025998]
 transform = Transform3D(2.0892353, 0, 0, 0, 1.7527912, 0, 0, 0, 14.768964, 1.7764537, -0.16944599, -5.7626534)
@@ -156,6 +183,7 @@ surface_material_override/0 = ExtResource("20_xdpir")
 surface_material_override/0 = ExtResource("21_s1ctx")
 
 [node name="L_turbine_glow" parent="rocketleaguecar/_vfx/_turbines" parent_id_path=PackedInt32Array(1779656680, 1283417069) index="1" unique_id=589771723]
+visible = false
 material_override = ExtResource("24_scfx5")
 surface_material_override/0 = ExtResource("24_scfx5")
 
@@ -163,6 +191,177 @@ surface_material_override/0 = ExtResource("24_scfx5")
 surface_material_override/0 = ExtResource("21_s1ctx")
 
 [node name="R_turbine_glow" parent="rocketleaguecar/_vfx/_turbines" parent_id_path=PackedInt32Array(1779656680, 1283417069) index="3" unique_id=1520369700]
+visible = false
 surface_material_override/0 = ExtResource("24_scfx5")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=565861045]
+transform = Transform3D(0.9878355, 0.03161882, -0.15225367, 0, 0.9791095, 0.20333362, 0.15550219, -0.20086016, 0.9671992, 7.791651, 5.3739643, -23.358187)
+light_color = Color(0.84486693, 0.84486705, 7.70092e-07, 1)
+light_energy = 3.702
+light_indirect_energy = 5.217
+light_volumetric_fog_energy = 4.135
+light_size = 0.527
+light_specular = 9.797
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 44.112
+spot_attenuation = -0.76
+spot_angle = 29.85
+spot_angle_attenuation = 4.2870913
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=2106400624]
+transform = Transform3D(0.98028517, -0.040176228, 0.19346006, -4.170155e-09, 0.9791095, 0.20333362, -0.19758777, -0.1993249, 0.95980656, -7.497795, 5.3739643, -23.486052)
+light_color = Color(0.84486693, 0.84486705, 7.70092e-07, 1)
+light_energy = 3.702
+light_indirect_energy = 5.217
+light_volumetric_fog_energy = 4.135
+light_size = 0.527
+light_specular = 9.797
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 49.36
+spot_attenuation = -0.76
+spot_angle = 27.42
+spot_angle_attenuation = 2.1435478
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="." unique_id=1122219809]
+transform = Transform3D(0.99974936, -0.004551901, 0.02191872, -0.0031614716, 0.94058853, 0.3395337, -0.022162024, -0.3395179, 0.9403384, -0.21498582, 14.650613, 27.6061)
+light_color = Color(0.6988474, 0.392859, 0.14172527, 1)
+spot_range = 5.708
+spot_attenuation = -3.59
+spot_angle = 24.834305
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="." unique_id=1889585596]
+transform = Transform3D(0.9997494, -0.0045519015, 0.021918725, -0.0031614718, 0.9405886, 0.33953372, -0.022162026, -0.33951792, 0.9403385, 10.139951, 14.650613, 26.456396)
+light_color = Color(0.6691766, 0, 0.10630933, 1)
+light_energy = 1.649
+spot_range = 5.708
+spot_attenuation = -3.59
+spot_angle = 24.834305
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="." unique_id=1100785689]
+transform = Transform3D(0.9997494, -0.004551901, 0.021918725, -0.0031614718, 0.9405886, 0.33953372, -0.022162026, -0.33951792, 0.9403385, -10.9050045, 14.650613, 26.456396)
+light_color = Color(0.6691766, 0, 0.10630933, 1)
+light_energy = 1.649
+spot_range = 5.708
+spot_attenuation = -3.59
+spot_angle = 24.834305
+
+[node name="SpotLight3D6" type="SpotLight3D" parent="." unique_id=783032001]
+transform = Transform3D(0.9997494, -0.0045519006, 0.021918725, -0.022384403, -0.19023158, 0.98148406, -0.00029798414, -0.98172873, -0.1902858, -7.8584356, 12.268721, -27.212835)
+light_color = Color(0.99998134, 0.7123924, 0.6874936, 1)
+light_energy = 1.649
+spot_range = 7.550852
+spot_attenuation = -2.1
+spot_angle = 38.466747
+metadata/_edit_group_ = true
+
+[node name="SpotLight3D7" type="SpotLight3D" parent="." unique_id=2002456139]
+transform = Transform3D(0.9997494, -0.0045519006, 0.021918725, -0.022384403, -0.19023158, 0.98148406, -0.00029798414, -0.98172873, -0.1902858, 7.6773224, 12.268721, -27.212835)
+light_color = Color(0.99998134, 0.7123924, 0.6874936, 1)
+light_energy = 1.649
+spot_range = 7.550852
+spot_attenuation = -2.1
+spot_angle = 38.466747
+metadata/_edit_group_ = true
+
+[node name="SpotLight3D8" type="SpotLight3D" parent="." unique_id=379617776]
+transform = Transform3D(0.9997494, -0.0045519, 0.021918725, -0.0064501967, -0.9961586, 0.08733018, 0.021437006, -0.08744967, -0.9959383, 7.3355446, 5.6045704, -33.93202)
+light_color = Color(0.99998134, 0.7123924, 0.6874936, 1)
+light_energy = 1.649
+spot_range = 7.550852
+spot_attenuation = -2.1
+spot_angle = 38.466747
+metadata/_edit_group_ = true
+
+[node name="SpotLight3D9" type="SpotLight3D" parent="." unique_id=1616888430]
+transform = Transform3D(0.9997494, -0.0045519, 0.021918725, -0.0064501967, -0.9961586, 0.08733018, 0.021437006, -0.08744967, -0.9959383, -7.6199207, 5.6045704, -33.93202)
+light_color = Color(0.99998134, 0.7123924, 0.6874936, 1)
+light_energy = 1.649
+spot_range = 7.550852
+spot_attenuation = -2.1
+spot_angle = 38.466747
+metadata/_edit_group_ = true
+
+[node name="SpotLight3D10" type="SpotLight3D" parent="." unique_id=407141681]
+transform = Transform3D(-0.100563675, 0.50091094, 0.8596367, -0.054100513, -0.8654915, 0.49799368, 0.9934587, 0.003573285, 0.11413654, -11.695551, 6.438695, 15.239351)
+light_color = Color(0, 0.91418177, 0.8763708, 1)
+light_energy = 1.649
+spot_range = 14.555916
+spot_attenuation = 0.34
+spot_angle = 53.60333
+metadata/_edit_group_ = true
+
+[node name="SpotLight3D12" type="SpotLight3D" parent="." unique_id=1897113236]
+transform = Transform3D(-0.10975638, -0.49054784, -0.86447465, -0.054100547, -0.8654915, 0.4979936, -0.99248517, 0.10142652, 0.06845431, 9.389089, 6.3298836, 14.796135)
+light_color = Color(0, 0.91418177, 0.8763708, 1)
+light_energy = 1.649
+spot_range = 14.555916
+spot_attenuation = 0.34
+spot_angle = 53.60333
+metadata/_edit_group_ = true
+
+[node name="SpotLight3D13" type="SpotLight3D" parent="." unique_id=1874348233]
+transform = Transform3D(-0.10975638, -0.49054784, -0.86447465, -0.054100547, -0.8654915, 0.4979936, -0.99248517, 0.10142652, 0.06845431, 9.389089, 6.3298836, 14.796135)
+light_color = Color(0, 0.91418177, 0.8763708, 1)
+light_energy = 1.649
+spot_range = 14.555916
+spot_attenuation = 0.34
+spot_angle = 53.60333
+metadata/_edit_group_ = true
+
+[node name="SpotLight3D14" type="SpotLight3D" parent="." unique_id=1464900505]
+transform = Transform3D(0.46321666, -0.46356755, -0.755338, -0.05410055, -0.8654915, 0.4979936, -0.8845923, -0.18981472, -0.42598933, 10.793141, 4.809985, -17.047493)
+light_color = Color(0, 0.91418177, 0.8763708, 1)
+light_energy = 1.649
+spot_range = 14.555916
+spot_attenuation = 0.34
+spot_angle = 53.60333
+metadata/_edit_group_ = true
+
+[node name="SpotLight3D11" type="SpotLight3D" parent="." unique_id=345419249]
+transform = Transform3D(-0.52611035, 0.4485914, 0.7224775, -0.054100536, -0.8654915, 0.49799365, 0.8486938, 0.22291318, 0.47961307, -10.705853, 7.356147, -17.10038)
+light_color = Color(0, 0.91418177, 0.8763708, 1)
+light_energy = 1.649
+spot_range = 12.719919
+spot_attenuation = 0.34
+spot_angle = 53.60333
+metadata/_edit_group_ = true
+
+[node name="AreaLight3D" type="AreaLight3D" parent="." unique_id=1911990722]
+transform = Transform3D(-0.99506295, 0, 0.09924551, 0, 1, 0, -0.0992455, 0, -0.9950629, -0.8900995, 4.6589527, 21.86128)
+light_color = Color(0.33930588, 0.86392236, 0.76792896, 1)
+light_size = 0.372
+area_range = 28.058
+area_attenuation = -1.218
+area_size = Vector2(0.595, 0.67)
+
+[node name="AreaLight3D2" type="AreaLight3D" parent="." unique_id=1895508167]
+transform = Transform3D(-0.029177446, 0, 0.99957424, 0, 1, 0, -0.99957424, 0, -0.029177446, 7.133382, 5.7602863, 43.093807)
+light_color = Color(0, 0.37686568, 0.061999567, 1)
+light_indirect_energy = 2.514
+light_volumetric_fog_energy = 5.757
+light_size = 0.554
+light_negative = true
+light_specular = 10.297
+shadow_enabled = true
+shadow_bias = 0.37
+shadow_normal_bias = 4.851
+shadow_transmittance_bias = -3.626
+shadow_opacity = 0.74
+area_range = 13.967
+area_attenuation = -2.434
+area_size = Vector2(24.655, 3.6)
+
+[node name="AreaLight3D3" type="AreaLight3D" parent="." unique_id=1761108356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2296143, 0, -22.900959)
+light_color = Color(0.7028507, 0.78841347, 0.49408567, 1)
+light_energy = 2.622
+light_indirect_energy = 5.0
+light_volumetric_fog_energy = 5.541
+light_size = 0.345
+area_range = 35.941
+area_attenuation = -1.114
+area_size = Vector2(14.65, 0.79)
 
 [editable path="rocketleaguecar"]

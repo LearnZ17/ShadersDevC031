@@ -21,7 +21,7 @@ operator = 2
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_ijkaj"]
 linked_parent_graph_frame = 14
-size = Vector2(584.0005, 300)
+size = Vector2(584, 300)
 title = "Manual"
 attached_nodes = PackedInt32Array(18, 19, 20)
 
@@ -110,7 +110,7 @@ operator = 2
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_12fn0"]
 linked_parent_graph_frame = 48
-size = Vector2(1964.0004, 1031.0005)
+size = Vector2(1964.0001, 1031)
 title = "Parallax"
 attached_nodes = PackedInt32Array(34, 28, 23, 33, 30, 22, 29, 27, 31, 32, 25, 26, 24)
 
@@ -129,7 +129,7 @@ operator = 2
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_ap5pb"]
 linked_parent_graph_frame = 14
-size = Vector2(584, 300.00006)
+size = Vector2(584, 300)
 title = "Manual"
 attached_nodes = PackedInt32Array(43, 44, 45)
 
@@ -166,7 +166,7 @@ default_value_enabled = true
 default_value = 100.0
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_k6w15"]
-size = Vector2(3404, 1112.0005)
+size = Vector2(3404, 1112)
 title = "Sparks"
 attached_nodes = PackedInt32Array(47, 46, 38, 39, 37, 36, 35)
 
@@ -203,7 +203,7 @@ default_value_enabled = true
 default_value = 2.0
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_e7vnc"]
-size = Vector2(984.00006, 607.00244)
+size = Vector2(984, 607)
 title = "FRESNEl"
 attached_nodes = PackedInt32Array(53, 50, 54, 52, 56)
 
@@ -257,22 +257,22 @@ default_value_enabled = true
 default_value = Vector2(1, 1)
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_2ru7h"]
-size = Vector2(1329.0002, 437.0004)
+size = Vector2(1329, 437)
 title = "OFFSET"
 attached_nodes = PackedInt32Array(64, 63, 59, 61, 62, 60)
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_0gybq"]
-size = Vector2(646, 444.00024)
+size = Vector2(646.00006, 444)
 title = "SCALE"
 attached_nodes = PackedInt32Array(65, 66)
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_siesm"]
-size = Vector2(561, 464.00024)
+size = Vector2(561, 464)
 title = "IMAGE PATTERN"
 attached_nodes = PackedInt32Array(57, 58)
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_tx83e"]
-size = Vector2(587, 364.0006)
+size = Vector2(587, 364.00006)
 title = "ALBEDO"
 attached_nodes = PackedInt32Array(2, 5)
 
@@ -373,19 +373,19 @@ nodes/fragment/48/position = Vector2(-3520, 760)
 nodes/fragment/49/node = SubResource("VisualShaderNodeVectorOp_axoqf")
 nodes/fragment/49/position = Vector2(80, 680)
 nodes/fragment/50/node = SubResource("VisualShaderNodeFresnel_hhisn")
-nodes/fragment/50/position = Vector2(-680, 1960)
+nodes/fragment/50/position = Vector2(-680, 2040)
 nodes/fragment/51/node = SubResource("VisualShaderNodeVectorOp_uohwb")
 nodes/fragment/51/position = Vector2(340, 980)
 nodes/fragment/52/node = SubResource("VisualShaderNodeColorParameter_wdp21")
-nodes/fragment/52/position = Vector2(-640, 2220)
+nodes/fragment/52/position = Vector2(-640, 2300)
 nodes/fragment/53/node = SubResource("VisualShaderNodeVectorOp_6wn83")
-nodes/fragment/53/position = Vector2(-300, 2160)
+nodes/fragment/53/position = Vector2(-300, 2240)
 nodes/fragment/54/node = SubResource("VisualShaderNodeFloatParameter_vchbj")
-nodes/fragment/54/position = Vector2(-1000, 2200)
+nodes/fragment/54/position = Vector2(-1000, 2280)
 nodes/fragment/55/node = SubResource("VisualShaderNodeFrame_e7vnc")
-nodes/fragment/55/position = Vector2(-1020, 1920)
+nodes/fragment/55/position = Vector2(-1080, 2000)
 nodes/fragment/56/node = SubResource("VisualShaderNodeBooleanParameter_e7vnc")
-nodes/fragment/56/position = Vector2(-1040, 2020)
+nodes/fragment/56/position = Vector2(-1040, 2100)
 nodes/fragment/57/node = SubResource("VisualShaderNodeTexture_1giyq")
 nodes/fragment/57/position = Vector2(-960, -540)
 nodes/fragment/58/node = SubResource("VisualShaderNodeTexture2DParameter_r4ejg")

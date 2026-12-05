@@ -5,6 +5,6 @@
 [resource]
 render_priority = 0
 shader = ExtResource("1_pgaxf")
-shader_parameter/radius = 1.42
-shader_parameter/baseColor = Color(0.5137255, 0.57254905, 1, 1)
-shader_parameter/emission_intensity = 1.20000001788144
+shader_parameter/radius = 2.24
+shader_parameter/baseColor = Color(0.79169524, 0, 0.780206, 0.943)
+shader_parameter/emission_intensity = 0.60000000894072

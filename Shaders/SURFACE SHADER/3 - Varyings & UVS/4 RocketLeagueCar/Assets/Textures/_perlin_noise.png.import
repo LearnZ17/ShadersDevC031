@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c64bsq3vlv1li"
-path.s3tc="res://.godot/imported/rl_BGimage.jpg-7b0ce4d2f4fc15439150e2aacd327548.s3tc.ctex"
+uid="uid://cutnky0i1dbn6"
+path.s3tc="res://.godot/imported/_perlin_noise.png-015eee2892229ed0385be8b656742f05.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/rl_BGimage.jpg"
-dest_files=["res://.godot/imported/rl_BGimage.jpg-7b0ce4d2f4fc15439150e2aacd327548.s3tc.ctex"]
+source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_perlin_noise.png"
+dest_files=["res://.godot/imported/_perlin_noise.png-015eee2892229ed0385be8b656742f05.s3tc.ctex"]
 
 [params]
 
@@ -21,18 +21,18 @@ compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
-compress/hdr_compression=1
-compress/normal_map=0
-compress/channel_pack=0
+compress/hdr_compression=0
+compress/normal_map=2
+compress/channel_pack=1
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=0
+roughness/mode=1
 roughness/src_normal=""
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2
 process/channel_remap/alpha=3
-process/fix_alpha_border=true
+process/fix_alpha_border=false
 process/premult_alpha=false
 process/normal_map_invert_y=false
 process/hdr_as_srgb=false

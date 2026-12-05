@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bjix7m870miq5"]
+
+[ext_resource type="Shader" uid="uid://d0vmtxqppqci0" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/_shaders/turbine_screenUV_VS_SHA.tres" id="1_symef"]
+[ext_resource type="Texture2D" uid="uid://dlct5e6hy5uwr" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_galaxy_screen_albedo.jpg" id="2_jbqyb"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_symef")
+shader_parameter/MapOrWindow = true
+shader_parameter/MapResolution = 512.0
+shader_parameter/WindowResolution = 11.29
+shader_parameter/albedoMap = ExtResource("2_jbqyb")
+shader_parameter/fresnelInvert = true
+shader_parameter/powFresnel = 1.0
+shader_parameter/colorFresnel = Color(0.96292025, 0.0002360332, 0.8346606, 1)

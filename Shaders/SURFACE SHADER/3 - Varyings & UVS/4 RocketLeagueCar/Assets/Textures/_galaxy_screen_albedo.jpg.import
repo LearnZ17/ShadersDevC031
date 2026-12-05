@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fhpo58x6fht1"
-path.s3tc="res://.godot/imported/T_NoiseHurl.png-42f23ec0bb125ca35f8d70c41d53aac7.s3tc.ctex"
+uid="uid://dlct5e6hy5uwr"
+path.s3tc="res://.godot/imported/_galaxy_screen_albedo.jpg-d90f3f8eb8d988e2f4ff71df454bca1f.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/T_NoiseHurl.png"
-dest_files=["res://.godot/imported/T_NoiseHurl.png-42f23ec0bb125ca35f8d70c41d53aac7.s3tc.ctex"]
+source_file="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Textures/_galaxy_screen_albedo.jpg"
+dest_files=["res://.godot/imported/_galaxy_screen_albedo.jpg-d90f3f8eb8d988e2f4ff71df454bca1f.s3tc.ctex"]
 
 [params]
 
@@ -23,16 +23,16 @@ compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
-compress/channel_pack=1
+compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=1
+roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2
 process/channel_remap/alpha=3
-process/fix_alpha_border=false
+process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false
 process/hdr_as_srgb=false
