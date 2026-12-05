@@ -17,6 +17,13 @@
 [ext_resource type="Script" uid="uid://c1wogp6prg65g" path="res://Shaders/LIGHT SHADER/0 - Common/Scripts/GDs_CamController.gd" id="13_qoriw"]
 [ext_resource type="Material" uid="uid://b7snrv4lkob1d" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_windowInt_Mat.tres" id="13_t71j7"]
 [ext_resource type="Material" uid="uid://ck67vtdquarad" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_grass_Mat.tres" id="16_5prj2"]
+[ext_resource type="Material" uid="uid://cg0xynjlkl2qn" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_generic_turbine_3.tres" id="18_hrnv8"]
+[ext_resource type="Material" uid="uid://dcdvuspxcanqw" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_generic_turbine.tres" id="18_v3k5k"]
+[ext_resource type="Material" uid="uid://bo0k1lhluysmw" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_turbine2_center_Mat.tres" id="19_jlxlp"]
+[ext_resource type="Material" uid="uid://df43g48henkwk" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_turbine_center_Mat.tres" id="19_xdpir"]
+[ext_resource type="Material" uid="uid://bu7vc0l421akd" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_generic_turbine_1.tres" id="20_xdpir"]
+[ext_resource type="Material" uid="uid://diw53f4ff5m04" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_generic_turbine_2.tres" id="21_s1ctx"]
+[ext_resource type="Material" uid="uid://dychoy02xsq7r" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/Assets/Materials/_car_turbine3_center_Mat.tres" id="24_scfx5"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_g7kvi"]
 panorama = ExtResource("2_qju5l")
@@ -69,7 +76,6 @@ shadow_enabled = true
 [node name="Skybox" type="MeshInstance3D" parent="." unique_id=438367325]
 transform = Transform3D(146.72386, 13.734013, -19.926397, -17.683508, 144.43263, -30.660666, 16.522022, 32.621464, 144.14029, -4.180359, -9.838776, 20.998512)
 material_override = ExtResource("2_300h5")
-transparency = 0.15
 cast_shadow = 0
 ignore_occlusion_culling = true
 visibility_range_fade_mode = 1
@@ -89,7 +95,7 @@ material_override = ExtResource("6_5v6yl")
 material_override = ExtResource("7_i8560")
 
 [node name="_details" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="3" unique_id=299255724]
-transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033752e-09, 0.010672285, 0, -0.0031528058, -5.088942e-09, 0.0073213745, -0.22483063, 0.116769426)
+transform = Transform3D(0.0049467473, 0, 0, 0, -1.5033752e-09, 0.010672285, 0, -0.0031528058, -5.0889417e-09, 0.0073213745, -0.22483063, 0.116769426)
 material_override = ExtResource("4_1npyc")
 
 [node name="_disc" parent="rocketleaguecar/_car" parent_id_path=PackedInt32Array(1779656680, 1947518153) index="4" unique_id=1127147211]
@@ -124,5 +130,39 @@ material_override = ExtResource("16_5prj2")
 [node name="_ground" parent="rocketleaguecar/_grass" parent_id_path=PackedInt32Array(1779656680, 2036420327) index="1" unique_id=1283386338]
 transform = Transform3D(0.0010049933, 0.0011503428, -0.00042712994, 3.1301402e-05, -1.4254386e-05, 0.064991765, 0.001143817, -0.0010103369, -0.0014032581, 0.03844252, -0.85246676, 0.025420252)
 material_override = ExtResource("7_se85u")
+
+[node name="_L_nitro" parent="rocketleaguecar/_vfx" parent_id_path=PackedInt32Array(1779656680, 1949055668) index="0" unique_id=228216858]
+transform = Transform3D(1.1008062, -0.012327388, 0.09767992, -0.51598483, -0.03672258, 0.20837805, 0.0020228764, -2.658705, -0.0033310647, -0.4805466, 8.040046, 26.247194)
+surface_material_override/0 = ExtResource("18_hrnv8")
+surface_material_override/1 = ExtResource("19_jlxlp")
+
+[node name="_R_nitro" parent="rocketleaguecar/_vfx" parent_id_path=PackedInt32Array(1779656680, 1949055668) index="1" unique_id=1376807445]
+transform = Transform3D(1.1008062, -0.01232744, 0.09767991, -0.51598483, -0.03672279, 0.20837805, -0.0020228946, 2.658705, 0.003331083, -0.4805466, 8.040046, 26.247194)
+surface_material_override/0 = ExtResource("18_hrnv8")
+surface_material_override/1 = ExtResource("19_jlxlp")
+
+[node name="C_propulsor" parent="rocketleaguecar/_vfx/_rocket" parent_id_path=PackedInt32Array(1779656680, 1240229337) index="0" unique_id=1104469865]
+surface_material_override/0 = ExtResource("19_xdpir")
+
+[node name="C_propulsorribbon" parent="rocketleaguecar/_vfx/_rocket" parent_id_path=PackedInt32Array(1779656680, 1240229337) index="1" unique_id=1757830716]
+transform = Transform3D(1.1396234, 0, 0, 0, 1.1396234, 0, 0, 0, 2.3143423, 0.093131036, -0.063566685, -3.5168114)
+surface_material_override/0 = ExtResource("18_v3k5k")
+
+[node name="C_turbinepropulsor" parent="rocketleaguecar/_vfx/_rocket" parent_id_path=PackedInt32Array(1779656680, 1240229337) index="2" unique_id=960025998]
+transform = Transform3D(2.0892353, 0, 0, 0, 1.7527912, 0, 0, 0, 14.768964, 1.7764537, -0.16944599, -5.7626534)
+surface_material_override/0 = ExtResource("20_xdpir")
+
+[node name="L_turbine" parent="rocketleaguecar/_vfx/_turbines" parent_id_path=PackedInt32Array(1779656680, 1283417069) index="0" unique_id=1142726848]
+surface_material_override/0 = ExtResource("21_s1ctx")
+
+[node name="L_turbine_glow" parent="rocketleaguecar/_vfx/_turbines" parent_id_path=PackedInt32Array(1779656680, 1283417069) index="1" unique_id=589771723]
+material_override = ExtResource("24_scfx5")
+surface_material_override/0 = ExtResource("24_scfx5")
+
+[node name="R_turbine" parent="rocketleaguecar/_vfx/_turbines" parent_id_path=PackedInt32Array(1779656680, 1283417069) index="2" unique_id=439226036]
+surface_material_override/0 = ExtResource("21_s1ctx")
+
+[node name="R_turbine_glow" parent="rocketleaguecar/_vfx/_turbines" parent_id_path=PackedInt32Array(1779656680, 1283417069) index="3" unique_id=1520369700]
+surface_material_override/0 = ExtResource("24_scfx5")
 
 [editable path="rocketleaguecar"]

@@ -1,21 +1,22 @@
 shader_type spatial;
 render_mode unshaded, cull_disabled;
 
-uniform sampler2D noise_tex : filter_linear_mipmap, repeat_enable;
-uniform vec3 line_color : source_color = vec3(0.05, 0.05, 0.05);
-uniform vec3 base_color : source_color = vec3(0.42, 0.42, 0.42);
+group_uniforms properties;
+	uniform sampler2D noise_tex : filter_linear_mipmap, repeat_enable;
+	uniform vec3 line_color : source_color = vec3(0.05, 0.05, 0.05);
+	uniform vec3 base_color : source_color = vec3(0.42, 0.42, 0.42);
 
-uniform float zoom : hint_range(0.05, 2.0, 0.01) = 0.35;
-uniform int repeat = 8;
-uniform float line_threshold : hint_range(0.0, 1.0, 0.01) = 0.55;
-uniform float softness : hint_range(0.001, 0.5, 0.001) = 0.04;
+	uniform float zoom : hint_range(0.05, 2.0, 0.01) = 0.35;
+	uniform int repeat = 8;
+	uniform float line_threshold : hint_range(0.0, 1.0, 0.01) = 0.55;
+	uniform float softness : hint_range(0.001, 0.5, 0.001) = 0.04;
 
-// Center mask controls
-uniform float inner_radius : hint_range(0.0, 1.5, 0.01) = 0.35;
-uniform float center_feather : hint_range(0.0, 1.0, 0.01) = 0.35;
-uniform float tip_jitter : hint_range(0.0, 0.5, 0.01) = 0.08;
-uniform bool hard_circle_cutout = false;
-uniform float scroll_speed = 0.0;
+	// Center mask controls
+	uniform float inner_radius : hint_range(0.0, 1.5, 0.01) = 0.35;
+	uniform float center_feather : hint_range(0.0, 1.0, 0.01) = 0.35;
+	uniform float tip_jitter : hint_range(0.0, 0.5, 0.01) = 0.08;
+	uniform bool hard_circle_cutout = false;
+	uniform float scroll_speed = 0.0;
 
 void fragment() {
 	vec2 uv_centered = UV - vec2(0.5);

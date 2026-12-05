@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://df43g48henkwk"]
+
+[ext_resource type="Shader" uid="uid://c5gv0rpf5gccd" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/_shaders/circle_shape_CS_SHA.gdshader" id="1_pgaxf"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_pgaxf")
+shader_parameter/radius = 1.42
+shader_parameter/baseColor = Color(0.5137255, 0.57254905, 1, 1)
+shader_parameter/emission_intensity = 1.20000001788144

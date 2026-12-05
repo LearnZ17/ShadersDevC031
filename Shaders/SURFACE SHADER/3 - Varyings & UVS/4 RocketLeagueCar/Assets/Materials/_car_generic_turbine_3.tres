@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cg0xynjlkl2qn"]
+
+[ext_resource type="Shader" uid="uid://db8f2gtcbnlyi" path="res://Shaders/SURFACE SHADER/3 - Varyings & UVS/4 RocketLeagueCar/_shaders/turbine_CS_SHA.gdshader" id="1_7rjc5"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_7rjc5")
+shader_parameter/multiplier = 0.5
+shader_parameter/factor = 9.35
+shader_parameter/addition = 0.425
+shader_parameter/baseColor = Color(0.46455136, 1.2460557, 0.744052, 1)
+shader_parameter/emission_intensity = 4.0000000596048
